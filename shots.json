@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=4&seed=20261212" },
+  { "name": "2-bell-shaft-key.jpg", "query": "?shot=2&seed=20261212" },
+  { "name": "3-ember-works.jpg", "query": "?shot=3&seed=20261212" },
+  { "name": "4-flooded-gallery.jpg", "query": "?shot=1&seed=20261212" }
+]
